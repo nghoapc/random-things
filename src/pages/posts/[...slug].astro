@@ -1,0 +1,153 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getPosts, postUrl, formatDate, isoDate, readingTime, slugify, type Post } from '../../utils';
+import { CATEGORIES } from '../../consts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => {
+    const siblings = posts.filter((p) => p.data.category === post.data.category);
+    const i = siblings.findIndex((p) => p.id === post.id);
+    return {
+      params: { slug: post.id },
+      props: { post, newer: siblings[i - 1], older: siblings[i + 1] },
+    };
+  });
+}
+
+interface Props {
+  post: Post;
+  newer?: Post;
+  older?: Post;
+}
+const { post, newer, older } = Astro.props;
+const { Content } = await render(post);
+const cat = CATEGORIES[post.data.category];
+const mins = readingTime(post.body);
+---
+
+<Base title={post.data.title} description={post.data.description} type="article">
+  <article>
+    <a class="back" href={cat.href}>← {cat.label}</a>
+    <h1>{post.data.title}</h1>
+    <p class="meta mono">
+      <time datetime={isoDate(post.data.date)}>{formatDate(post.data.date)}</time>
+      <span>·</span>
+      <span>{mins} phút đọc</span>
+      {
+        post.data.tags.length > 0 && (
+          <>
+            <span>·</span>
+            {post.data.tags.map((t) => (
+              <a class="tag" href={`/tags/${slugify(t)}/`}>
+                #{t}
+              </a>
+            ))}
+          </>
+        )
+      }
+    </p>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    {
+      post.data.originalUrl && (
+        <p class="original muted">
+          Bài được chuyển từ blog cũ — <a href={post.data.originalUrl}>xem bản gốc trên Blogspot</a>.
+        </p>
+      )
+    }
+  </article>
+
+  {
+    (newer || older) && (
+      <nav class="pager" aria-label="Bài khác">
+        <div>
+          {older && (
+            <a href={postUrl(older)}>
+              <span class="mono">← Bài cũ hơn</span>
+              {older.data.title}
+            </a>
+          )}
+        </div>
+        <div class="right">
+          {newer && (
+            <a href={postUrl(newer)}>
+              <span class="mono">Bài mới hơn →</span>
+              {newer.data.title}
+            </a>
+          )}
+        </div>
+      </nav>
+    )
+  }
+</Base>
+
+<style>
+  .back {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .back:hover {
+    color: var(--accent);
+  }
+  h1 {
+    font-size: clamp(1.85rem, 5vw, 2.4rem);
+    margin: 0.75rem 0 0.6rem;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0 0 2.25rem;
+  }
+  .original {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    font-style: italic;
+  }
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .pager a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    text-decoration: none;
+    color: var(--fg);
+    font-weight: 560;
+    line-height: 1.4;
+  }
+  .pager a:hover {
+    color: var(--accent);
+  }
+  .pager .mono {
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .pager .right {
+    text-align: right;
+  }
+  @media (max-width: 520px) {
+    .pager {
+      grid-template-columns: 1fr;
+    }
+    .pager .right {
+      text-align: left;
+    }
+  }
+</style>

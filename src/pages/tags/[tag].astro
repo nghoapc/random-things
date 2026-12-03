@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts, tagCounts, slugify, type Post } from '../../utils';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return tagCounts(posts).map((t) => ({
+    params: { tag: t.slug },
+    props: {
+      name: t.name,
+      posts: posts.filter((p) => p.data.tags.some((x) => slugify(x) === t.slug)),
+    },
+  }));
+}
+
+interface Props {
+  name: string;
+  posts: Post[];
+}
+const { name, posts } = Astro.props;
+---
+
+<Base title={`#${name}`} description={`Các bài viết với tag #${name}.`}>
+  <a class="back" href="/tags">← Tags</a>
+  <h1 class="h">#{name}</h1>
+  <p class="muted mono count">{posts.length} bài</p>
+  <PostList posts={posts} showCategory showTags={false} />
+</Base>
+
+<style>
+  .back {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .h {
+    font-family: var(--mono);
+    font-size: 1.9rem;
+    margin: 0.75rem 0 0.25rem;
+  }
+  .count {
+    margin: 0 0 1.5rem;
+    font-size: 0.85rem;
+  }
+</style>

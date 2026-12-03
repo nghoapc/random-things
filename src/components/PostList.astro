@@ -1,0 +1,92 @@
+---
+import { type Post, postUrl, formatDate, isoDate, slugify } from '../utils';
+import { CATEGORIES } from '../consts';
+
+interface Props {
+  posts: Post[];
+  showCategory?: boolean;
+  showTags?: boolean;
+}
+const { posts, showCategory = false, showTags = true } = Astro.props;
+---
+
+<ul class="post-list">
+  {
+    posts.map((post) => (
+      <li>
+        <time class="mono" datetime={isoDate(post.data.date)}>
+          {formatDate(post.data.date)}
+        </time>
+        <div>
+          <a class="title" href={postUrl(post)}>
+            {post.data.title}
+          </a>
+          {(showCategory || (showTags && post.data.tags.length > 0)) && (
+            <div class="meta">
+              {showCategory && (
+                <a class="tag cat" href={CATEGORIES[post.data.category].href}>
+                  {CATEGORIES[post.data.category].label}
+                </a>
+              )}
+              {showTags &&
+                post.data.tags.map((t) => (
+                  <a class="tag" href={`/tags/${slugify(t)}/`}>
+                    #{t}
+                  </a>
+                ))}
+            </div>
+          )}
+        </div>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .post-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  li {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    align-items: baseline;
+  }
+  time {
+    font-size: 0.85rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .title {
+    font-weight: 560;
+    font-size: 1.02rem;
+    text-decoration: none;
+    color: var(--fg);
+    line-height: 1.45;
+  }
+  .title:hover {
+    color: var(--accent);
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.6rem;
+    margin-top: 0.15rem;
+  }
+  .cat {
+    color: var(--accent);
+  }
+  @media (max-width: 520px) {
+    li {
+      grid-template-columns: 1fr;
+      gap: 0.1rem;
+      padding: 0.7rem 0;
+    }
+    time {
+      font-size: 0.8rem;
+    }
+  }
+</style>

@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from './PostList.astro';
+import { getPosts, groupByYear } from '../utils';
+import { CATEGORIES, type Category } from '../consts';
+
+interface Props {
+  category: Category;
+}
+const { category } = Astro.props;
+const meta = CATEGORIES[category];
+const posts = await getPosts(category);
+const years = groupByYear(posts);
+---
+
+<Base title={meta.label} description={meta.blurb}>
+  <header class="page-head">
+    <h1>{meta.label}</h1>
+    <p class="muted">{meta.blurb} <span class="mono">({posts.length} bài)</span></p>
+  </header>
+
+  {posts.length === 0 && <p class="muted">Chưa có bài nào. Sắp có 🙂</p>}
+
+  {
+    years.map(([year, list]) => (
+      <section>
+        <h2 class="section-title">
+          <span>{year}</span>
+        </h2>
+        <PostList posts={list} />
+      </section>
+    ))
+  }
+</Base>
+
+<style>
+  .page-head h1 {
+    font-size: 2.1rem;
+    margin: 1.5rem 0 0.35rem;
+  }
+  .page-head p {
+    margin: 0;
+  }
+</style>
