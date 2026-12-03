@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getPosts, tagCounts, slugify } from '../utils';
 import { CATEGORIES } from '../consts';
+import { ageText } from '../age';
 
 const all = await getPosts();
 const tech = all.filter((p) => p.data.category === 'tech');
@@ -14,13 +15,19 @@ const LIMIT = 6;
 
 <Base>
   <section class="intro">
-    <p>Lâu lắm rồi, hắn lại muốn viết bờ lóc 👋</p>
+    <p>Hắn - <span id="age">{ageText()}</span> - vẫn là một kẻ nghiện đêm, âm nhạc, và cafe</p>
+    <p>Nhờ sự phát triển của Ây-Ai, hắn đã vượt lười, thực hiện được cái dự định "viết riêng cho mình 1 trang, up lên host các thứ các thứ" từ gần tròn 1 chục năm về trước =))) </p>
     <p>
-      Cái dự định "viết riêng cho mình 1 trang, up lên host các thứ các thứ" từ hồi 2018, giờ mới làm xong =))
-      Ở đây có mấy thứ hắn học được khi đi <a href="/tech">code</a>, và cả mấy chuyện <a href="/random">linh tinh</a>:
-      review sách, đi phượt, cà phê với vài bài hát...
+      Ở đây có vài thứ hắn tản mạn về <a href="/tech">Code</a>, vài điều hắn học được mỗi ngày <a href="/til">#TIL</a> và cả mấy chuyện <a href="/random">linh tinh</a>:
+      review sách 📚, lang thang⛺️🔥, cà phê ☕️ với vài bài hát 🎶...
     </p>
   </section>
+  <script>
+    // Build-time value is the fallback; refresh with today's date in the browser.
+    import { ageText } from '../age';
+    const el = document.getElementById('age');
+    if (el) el.textContent = ageText();
+  </script>
 
   <h2 class="section-title">
     <span>{CATEGORIES.tech.label}</span>

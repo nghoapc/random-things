@@ -1,20 +1,21 @@
 ---
 layout: ../layouts/Page.astro
 title: About
-description: Vài dòng về cái thằng viết blog này.
+description: Vài dòng về hắn.
 ---
 
-Một thằng đi code, nghiện đêm, cà phê và vài bài hát. Đẹp trai không? Tất nhiên là có =))
+6 năm làm ~nghệ nhân~ Dev, 3.5 năm làm CuliOps
 
-Hồi 2018 hắn có hứa với lòng là sẽ "viết riêng cho mình 1 trang, up lên host các thứ các thứ". Hứa xong để đó gần chục năm, giờ mới làm thật. Hự 😤
+
 
 ## Ở đây có gì?
 
-- **[Code](/tech)**: mấy thứ hắn học được khi đi làm, ghi lại kẻo quên. Có khi đúng, có khi sai, ai thấy sai thì nhắc hắn với.
+- **[Code](/tech)**: Về học hành, công việc, và tất nhiên là không thể thiếu vài thứ linh tinh
 - **[#TIL](/til)**: Today I Learned, mấy mẩu nhỏ hắn vừa biết, note lẹ cho nhớ.
-- **[Linh tinh](/random)**: review sách, đi phượt, nhạc, cà phê, và mấy chuyện lảm nhảm lúc nửa đêm. Đa số dọn từ [blog cũ trên Blogspot](https://nghoapc.blogspot.com/) qua.
+- **[Linh tinh](/random)**: review sách, lang thang, nhạc, cà phê, và mấy chuyện lảm nhảm lúc nửa đêm. Dọn từ [blog cũ trên Blogspot](https://nghoapc.blogspot.com/) qua nữa.
 
 ## Tìm hắn ở đâu?
 
 - GitHub: [nghoapc](https://github.com/nghoapc)
+- Linkedin: [nghoapc](https://www.linkedin.com/in/nghoapc/)
 - RSS: [/rss.xml](/rss.xml), cho ai còn xài RSS =))

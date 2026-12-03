@@ -1,11 +1,13 @@
 @import '@fontsource-variable/inter/opsz.css';
 @import '@fontsource-variable/inter/opsz-italic.css';
+@import '@fontsource-variable/literata/opsz.css';
 @import '@fontsource/iosevka/400.css';
 @import '@fontsource/iosevka/700.css';
 
 :root {
   --sans: 'Inter Variable', Inter, -apple-system, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --serif: 'Iowan Old Style', 'Sitka Text', Palatino, 'Palatino Linotype', 'Book Antiqua', 'Noto Serif', Georgia, serif;
+  /* Iowan Old Style drops Vietnamese marks on capitals (Ở → Ơ), so headings use Literata */
+  --serif: 'Literata Variable', Literata, 'Noto Serif', Georgia, serif;
   --mono: Iosevka, ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
   --bg: #fbfaf7;
