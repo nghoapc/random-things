@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/Page.astro
-title: Hắn là ai?
+title: About
 description: Vài dòng về cái thằng viết blog này.
 ---
 
@@ -11,6 +11,7 @@ Hồi 2018 hắn có hứa với lòng là sẽ "viết riêng cho mình 1 trang
 ## Ở đây có gì?
 
 - **[Code](/tech)**: mấy thứ hắn học được khi đi làm, ghi lại kẻo quên. Có khi đúng, có khi sai, ai thấy sai thì nhắc hắn với.
+- **[#TIL](/til)**: Today I Learned, mấy mẩu nhỏ hắn vừa biết, note lẹ cho nhớ.
 - **[Linh tinh](/random)**: review sách, đi phượt, nhạc, cà phê, và mấy chuyện lảm nhảm lúc nửa đêm. Đa số dọn từ [blog cũ trên Blogspot](https://nghoapc.blogspot.com/) qua.
 
 ## Tìm hắn ở đâu?

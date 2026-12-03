@@ -6,6 +6,7 @@ import { CATEGORIES } from '../consts';
 
 const all = await getPosts();
 const tech = all.filter((p) => p.data.category === 'tech');
+const til = all.filter((p) => p.data.category === 'til');
 const random = all.filter((p) => p.data.category === 'random');
 const tags = tagCounts(all).slice(0, 14);
 const LIMIT = 6;
@@ -26,6 +27,12 @@ const LIMIT = 6;
     {tech.length > LIMIT && <a href="/tech">xem hết {tech.length} bài →</a>}
   </h2>
   {tech.length ? <PostList posts={tech.slice(0, LIMIT)} /> : <p class="muted">Chưa viết gì hết... để vài bữa update sau =)))</p>}
+
+  <h2 class="section-title">
+    <span>{CATEGORIES.til.label}</span>
+    {til.length > LIMIT && <a href="/til">xem hết {til.length} bài →</a>}
+  </h2>
+  {til.length ? <PostList posts={til.slice(0, LIMIT)} /> : <p class="muted">Chưa viết gì hết... để vài bữa update sau =)))</p>}
 
   <h2 class="section-title">
     <span>{CATEGORIES.random.label}</span>

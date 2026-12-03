@@ -56,7 +56,11 @@ const mins = readingTime(post.body);
     {
       post.data.originalUrl && (
         <p class="original muted">
-          Bài này hắn dọn từ blog cũ qua, <a href={post.data.originalUrl}>bản gốc vẫn còn ở Blogspot</a> nè.
+          {post.data.originalUrl.includes('github.com') ? (
+            <>Note này hắn lấy từ <a href={post.data.originalUrl}>GitHub issue</a> qua.</>
+          ) : (
+            <>Bài này hắn dọn từ blog cũ qua, <a href={post.data.originalUrl}>bản gốc vẫn còn ở Blogspot</a> nè.</>
+          )}
         </p>
       )
     }

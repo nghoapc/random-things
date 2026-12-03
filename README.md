@@ -20,7 +20,7 @@ Posts live in `src/content/posts/*.md`:
 title: "Tiêu đề"
 description: "Mô tả ngắn (SEO / RSS)"
 date: 2026-12-03
-category: tech        # tech = Kỹ thuật, random = Linh tinh
+category: tech        # tech = Code, til = #TIL, random = Linh tinh
 tags: ["astro", "dns"]
 draft: false          # drafts show in `npm run dev`, hidden in production
 ---
@@ -35,6 +35,14 @@ Colors and fonts: `src/styles/global.css`.
 
 Old Blogspot posts were imported with `node scripts/import-blogspot.mjs`
 (`--force` overwrites existing files).
+
+### #TIL
+
+TIL notes come from the issues of [nghoapc/til](https://github.com/nghoapc/til/issues).
+After opening a new issue there, run `npm run til` to add it as a post
+(`src/content/posts/til-<number>-<slug>.md`), then commit and push.
+`npm run til -- --force` re-imports every issue, overwriting local edits.
+Issue labels become tags.
 
 ## Deploy (GitHub Pages + Squarespace DNS)
 

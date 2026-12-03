@@ -9,6 +9,7 @@ export const SITE = {
 
 export const CATEGORIES = {
   tech: { label: 'Code', href: '/tech', blurb: 'Mấy thứ hắn học được khi đi code. Ghi lại kẻo quên =))' },
+  til: { label: '#TIL', href: '/til', blurb: 'Today I Learned. Mấy mẩu nhỏ hắn vừa biết, note lẹ vô đây.' },
   random: { label: 'Linh tinh', href: '/random', blurb: 'Review sách, đi phượt, nhạc, cà phê và mấy chuyện lảm nhảm lúc nửa đêm.' },
 } as const;
 
@@ -16,9 +17,10 @@ export type Category = keyof typeof CATEGORIES;
 
 export const NAV = [
   { label: 'Code', href: '/tech' },
+  { label: '#TIL', href: '/til' },
   { label: 'Linh tinh', href: '/random' },
   { label: 'Tags', href: '/tags' },
-  { label: 'Hắn là ai?', href: '/about' },
+  { label: 'About', href: '/about' },
 ];
 
 export const SOCIALS = [

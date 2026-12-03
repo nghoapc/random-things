@@ -200,10 +200,16 @@ h4 {
 .prose video {
   max-width: 100%;
   height: auto;
-  border-radius: 6px;
+  vertical-align: middle;
+}
+/* An image on its own line (not inline with text) is centered as a block */
+.prose p > img:only-child,
+.prose p > a:only-child > img,
+.prose video {
   display: block;
   margin-left: auto;
   margin-right: auto;
+  border-radius: 6px;
 }
 .prose figcaption {
   text-align: center;

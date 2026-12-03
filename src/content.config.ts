@@ -9,11 +9,11 @@ const posts = defineCollection({
     description: z.string().optional(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    // "tech" = Kỹ thuật, "random" = Linh tinh
-    category: z.enum(['tech', 'random']),
+    // "tech" = Code, "til" = #TIL, "random" = Linh tinh
+    category: z.enum(['tech', 'til', 'random']),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
-    // Link to the original post (used for posts imported from Blogspot)
+    // Link to the original (Blogspot post or GitHub issue)
     originalUrl: z.string().url().optional(),
   }),
 });

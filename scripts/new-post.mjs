@@ -1,10 +1,10 @@
-// Create a new post: npm run new -- "Tiêu đề bài viết" [tech|random]
+// Create a new post: npm run new -- "Tiêu đề bài viết" [tech|til|random]
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const [title, category = 'tech'] = process.argv.slice(2);
-if (!title || !['tech', 'random'].includes(category)) {
-  console.error('Usage: npm run new -- "Tiêu đề bài viết" [tech|random]');
+if (!title || !['tech', 'til', 'random'].includes(category)) {
+  console.error('Usage: npm run new -- "Tiêu đề bài viết" [tech|til|random]');
   process.exit(1);
 }
 
