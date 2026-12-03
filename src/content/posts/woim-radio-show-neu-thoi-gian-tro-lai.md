@@ -3,7 +3,7 @@ title: "[Woim Radio Show] Nếu Thời Gian Trở Lại"
 description: "https://www.nhaccuatui.com/bai-hat/neu-thoi-gian-tro-lai-woim-radio-online-25-radio-online.GN2wYR9A0yrI.html Lâu lắm mới nghe lại 1 bài woim cũ... để sẵn đây…"
 date: 2018-10-31T10:09:00.002-07:00
 category: random
-tags: ["blogspot","woim-radio-show"]
+tags: ["nhạc", "woim"]
 originalUrl: "https://nghoapc.blogspot.com/2018/10/woim-radio-show-neu-thoi-gian-tro-lai.html"
 ---
 

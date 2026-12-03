@@ -3,7 +3,7 @@ title: "Không(St)"
 description: "1. Trên đường đời, con sẽ gặp những người đối xử tệ với mình. Không ai có bổn phận phải đối xử tốt với con, trừ bố mẹ. Đối với những người đối xử tử tế với c…"
 date: 2017-12-16T01:09:00.002-08:00
 category: random
-tags: ["blogspot"]
+tags: ["reup"]
 originalUrl: "https://nghoapc.blogspot.com/2017/12/khongst.html"
 ---
 

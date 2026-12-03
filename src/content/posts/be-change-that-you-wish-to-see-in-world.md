@@ -3,7 +3,7 @@ title: "Be the change that you wish to see in the world!"
 description: "Từ nơi đây, hắn sẽ thay đổi cả thế giới, nhất định thế! Sai Gon, 31 Aug 2018"
 date: 2018-08-30T23:12:00.001-07:00
 category: random
-tags: ["blogspot"]
+tags: ["lảm nhảm"]
 originalUrl: "https://nghoapc.blogspot.com/2018/08/be-change-that-you-wish-to-see-in-world.html"
 ---
 

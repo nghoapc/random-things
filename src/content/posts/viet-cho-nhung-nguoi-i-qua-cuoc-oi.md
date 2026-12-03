@@ -3,7 +3,7 @@ title: "Viết cho những người đi qua cuộc đời..."
 description: "Cuộc đời vốn không giản dị như cách người này tặng người kia một viên kẹo đường, rồi mỉm cười tin rằng bây giờ và vĩnh viễn về sau trên môi luôn ngọt ngào đế…"
 date: 2017-12-15T23:01:00.001-08:00
 category: random
-tags: ["blogspot"]
+tags: ["reup"]
 originalUrl: "https://nghoapc.blogspot.com/2017/12/viet-cho-nhung-nguoi-i-qua-cuoc-oi.html"
 ---
 

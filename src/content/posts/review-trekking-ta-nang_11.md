@@ -3,7 +3,7 @@ title: "[Review] Trekking Tà Năng - Sàn Homestay"
 description: "Một lần lỡ hẹn với cái blog năm ngoái, năm nay quyết tâm phải viết lại review. Hự 😤😤😤. Hình nào nhỏ thì click vào để xem full nha 😁 Sài Gòn - Tà Năng Tre…"
 date: 2018-11-11T01:32:00.001-08:00
 category: random
-tags: ["blogspot","review"]
+tags: ["review", "phượt", "trekking"]
 originalUrl: "https://nghoapc.blogspot.com/2018/11/review-trekking-ta-nang_11.html"
 ---
 

@@ -3,7 +3,7 @@ title: "Người cũ còn thương...."
 description: "#Review #NCCT #NNT Hốt em nó về trong 1 buổi lượn nhà sách cách đây hơn nửa năm, nhưng phải đến hôm nay mới đọc xong câu chuyện cuối cùng để viết vài dòng re…"
 date: 2017-12-16T22:19:00.001-08:00
 category: random
-tags: ["blogspot"]
+tags: ["review", "sách"]
 originalUrl: "https://nghoapc.blogspot.com/2017/12/nguoi-cu-con-thuong.html"
 ---
 

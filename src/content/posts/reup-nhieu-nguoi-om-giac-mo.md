@@ -3,7 +3,7 @@ title: "[Reup] Nhiều người ôm giấc mơ"
 description: "Có những giấc mơ bị nhấn chìm giữa bộn bề cuộc sống, khiến đôi lúc ta quên mất rằng mình đã từng mong muốn 1 điều như thế. Mình từng mong muốn mở 1 quán cf g…"
 date: 2018-10-13T08:15:00.004-07:00
 category: random
-tags: ["blogspot","reup"]
+tags: ["reup", "cafe", "mơ mộng"]
 originalUrl: "https://nghoapc.blogspot.com/2018/10/reup-nhieu-nguoi-om-giac-mo.html"
 ---
 

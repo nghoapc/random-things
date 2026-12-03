@@ -3,7 +3,7 @@ title: "Lâu lắm rồi, hắn lại viết blog"
 description: "Lâu lắm rồi, hắn lại muốn viết bờ lóc. Giữa những bộn bề, hắn lại gạt hết tất cả mọi thứ qua một bên, mở blog của hắn, đọc lại những bài cũ. Hắn chợt nhớ, hắ…"
 date: 2018-06-08T10:18:00.000-07:00
 category: random
-tags: ["blogspot"]
+tags: ["lảm nhảm", "cafe"]
 originalUrl: "https://nghoapc.blogspot.com/2018/06/lau-lam-roi-han-lai-viet-blog.html"
 ---
 

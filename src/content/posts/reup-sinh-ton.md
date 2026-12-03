@@ -3,7 +3,7 @@ title: "[Reup] Sinh tồn"
 description: "Chuyến xe từ ĐăkMil cập bến Sài Gòn lúc 3h sáng. 3h15, câu chuyện trên chuyến Grab giữa anh của nó và chú tài xế. - Anh chạy Grab được lâu chưa vậy anh? Thu…"
 date: 2018-11-28T20:44:00.001-08:00
 category: random
-tags: ["blogspot","reup"]
+tags: ["reup", "sài gòn"]
 originalUrl: "https://nghoapc.blogspot.com/2018/11/reup-sinh-ton.html"
 ---
 

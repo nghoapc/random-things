@@ -5,9 +5,9 @@ import { getPosts, tagCounts } from '../../utils';
 const tags = tagCounts(await getPosts());
 ---
 
-<Base title="Tags" description="Tất cả tags trên blog.">
+<Base title="Tags" description="Tất cả tags hắn từng gắn.">
   <h1 class="h">Tags</h1>
-  {tags.length === 0 && <p class="muted">Chưa có tag nào.</p>}
+  {tags.length === 0 && <p class="muted">Chưa có tag nào hết.</p>}
   <ul class="tags">
     {
       tags.map((t) => (

@@ -3,7 +3,7 @@ title: "[Review] Nhà nàng ở cạnh nhà tôi"
 description: "#review #NNOCNT Lâu lắm rồi không viết 1 cái gì đó dài dài =)) Gấp lại cuốn truyện vào 0:30p sáng, sau 2 đêm đọc mải miết, lôi cuốn đến không dừng được. Khôn…"
 date: 2019-01-22T23:01:00.003-08:00
 category: random
-tags: ["blogspot","review"]
+tags: ["review", "sách", "voz"]
 originalUrl: "https://nghoapc.blogspot.com/2019/01/reupreview-nha-nang-o-canh-nha-toi.html"
 ---
 

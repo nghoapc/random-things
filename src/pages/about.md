@@ -1,26 +1,19 @@
 ---
 layout: ../layouts/Page.astro
-title: Về mình
-description: Đôi điều về chủ blog.
+title: Hắn là ai?
+description: Vài dòng về cái thằng viết blog này.
 ---
 
-Chào bạn, mình là **Hoà** — một software engineer.
+Một thằng đi code, nghiện đêm, cà phê và vài bài hát. Đẹp trai không? Tất nhiên là có =))
 
-<!-- TODO: viết lại phần này theo ý bạn -->
+Hồi 2018 hắn có hứa với lòng là sẽ "viết riêng cho mình 1 trang, up lên host các thứ các thứ". Hứa xong để đó gần chục năm, giờ mới làm thật. Hự 😤
 
-Mình viết blog này để:
+## Ở đây có gì?
 
-- Ghi lại những thứ học được khi làm phần mềm (mục [Kỹ thuật](/tech)).
-- Lưu giữ mấy chuyện đời thường, review sách, phim, những chuyến đi (mục [Linh tinh](/random)) — phần lớn được chuyển từ [blog cũ trên Blogspot](https://nghoapc.blogspot.com/).
+- **[Code](/tech)**: mấy thứ hắn học được khi đi làm, ghi lại kẻo quên. Có khi đúng, có khi sai, ai thấy sai thì nhắc hắn với.
+- **[Linh tinh](/random)**: review sách, đi phượt, nhạc, cà phê, và mấy chuyện lảm nhảm lúc nửa đêm. Đa số dọn từ [blog cũ trên Blogspot](https://nghoapc.blogspot.com/) qua.
 
-## Hiện tại
+## Tìm hắn ở đâu?
 
-- Đang làm việc tại …
-- Quan tâm tới: …
-
-## Liên lạc
-
-- GitHub: …
-- Email: …
-
-Theo dõi blog qua [RSS](/rss.xml).
+- GitHub: [nghoapc](https://github.com/nghoapc)
+- RSS: [/rss.xml](/rss.xml), cho ai còn xài RSS =))

@@ -3,7 +3,7 @@ title: "- Bao nhiêu phần trăm số người tiếp xúc với cậu sẽ th�
 description: "- Bao nhiêu phần trăm số người tiếp xúc với cậu sẽ thích cậu? - Hmmm... Có lẽ đây là câu hỏi sẽ chẳng bao giờ có câu trả lời từ mình. Nhưng liệu điều đó có q…"
 date: 2018-02-01T10:03:00.001-08:00
 category: random
-tags: ["blogspot"]
+tags: ["lảm nhảm"]
 originalUrl: "https://nghoapc.blogspot.com/2018/02/bao-nhieu-phan-tram-so-nguoi-tiep-xuc.html"
 ---
 

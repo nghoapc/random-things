@@ -3,7 +3,7 @@ title: "Ngày xưa có 1 chuyện tình..."
 description: "# Review #NXCMCT # NNA Mình thích những tác phẩm dành cho thiếu nhi của nhà văn Nguyễn Nhật Ánh, nhưng câu chuyện này đi xa hơn một câu chuyện dành cho thiếu…"
 date: 2017-12-16T22:25:00.002-08:00
 category: random
-tags: ["blogspot"]
+tags: ["review", "sách", "nna"]
 originalUrl: "https://nghoapc.blogspot.com/2017/12/ngay-xua-co-1-chuyen-tinh.html"
 ---
 

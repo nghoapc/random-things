@@ -3,7 +3,7 @@ title: "Bạn có là một nửa của tôi chăng? (NNA-NXCMCT)"
 description: "Thiếu một nửa, tôi đi tìm một nửa Một nửa nắng vàng, một nửa mưa bay Một nửa khuya, một nửa chiều, nửa gió Ai sẽ là một nửa của tôi đây? Nhớ một nửa, tôi đi…"
 date: 2017-12-16T22:31:00.000-08:00
 category: random
-tags: ["blogspot"]
+tags: ["thơ", "nna"]
 originalUrl: "https://nghoapc.blogspot.com/2017/12/ban-co-la-mot-nua-cua-toi-chang-nna.html"
 ---
 

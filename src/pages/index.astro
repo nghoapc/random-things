@@ -13,30 +13,32 @@ const LIMIT = 6;
 
 <Base>
   <section class="intro">
+    <p>Lâu lắm rồi, hắn lại muốn viết bờ lóc 👋</p>
     <p>
-      Xin chào, mình là <strong>Hoà</strong> 👋 Đây là nơi mình ghi lại những thứ học được khi làm phần mềm,
-      và cả mấy chuyện <a href="/random">linh tinh</a> ngoài giờ code.
+      Cái dự định "viết riêng cho mình 1 trang, up lên host các thứ các thứ" từ hồi 2018, giờ mới làm xong =))
+      Ở đây có mấy thứ hắn học được khi đi <a href="/tech">code</a>, và cả mấy chuyện <a href="/random">linh tinh</a>:
+      review sách, đi phượt, cà phê với vài bài hát...
     </p>
   </section>
 
   <h2 class="section-title">
     <span>{CATEGORIES.tech.label}</span>
-    {tech.length > LIMIT && <a href="/tech">tất cả {tech.length} →</a>}
+    {tech.length > LIMIT && <a href="/tech">xem hết {tech.length} bài →</a>}
   </h2>
-  {tech.length ? <PostList posts={tech.slice(0, LIMIT)} /> : <p class="muted">Chưa có bài nào.</p>}
+  {tech.length ? <PostList posts={tech.slice(0, LIMIT)} /> : <p class="muted">Chưa viết gì hết... để vài bữa update sau =)))</p>}
 
   <h2 class="section-title">
     <span>{CATEGORIES.random.label}</span>
-    {random.length > LIMIT && <a href="/random">tất cả {random.length} →</a>}
+    {random.length > LIMIT && <a href="/random">xem hết {random.length} bài →</a>}
   </h2>
-  {random.length ? <PostList posts={random.slice(0, LIMIT)} /> : <p class="muted">Chưa có bài nào.</p>}
+  {random.length ? <PostList posts={random.slice(0, LIMIT)} /> : <p class="muted">Chưa viết gì hết... để vài bữa update sau =)))</p>}
 
   {
     tags.length > 0 && (
       <>
         <h2 class="section-title">
           <span>Tags</span>
-          <a href="/tags">tất cả →</a>
+          <a href="/tags">xem hết →</a>
         </h2>
         <div class="tag-cloud">
           {tags.map((t) => (
@@ -60,6 +62,9 @@ const LIMIT = 6;
   }
   .intro p {
     margin: 0;
+  }
+  .intro p + p {
+    margin-top: 0.6rem;
   }
   .tag-cloud {
     display: flex;
